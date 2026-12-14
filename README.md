@@ -6,7 +6,7 @@ Trivy image/filesystem scanning, Kubernetes manifests, and a Helm chart for dev/
 
 ## Architecture
 - **Web tier:** React + Vite, served by Nginx. Product catalogue, cart, checkout, order receipt.
-- **API tier:** Node.js + Express REST API. Products, orders, health endpoint.
+- **API tier:** Node.js + Express REST API. Products, orders, health endpoint. 
 - **Data tier:** MySQL 8.0 with an initialization schema and persistent volume.
 - **Delivery:** GitHub Actions builds/tests/scans images and deploys a Helm release to EKS or
   another reachable Kubernetes cluster. An EC2-hosted Kubernetes cluster can be used for practice,
