@@ -50,7 +50,7 @@ Workflow runs on pushes and pull requests. Pushes to `main` deploy `dev`; manual
 dispatch supports `dev`, `staging`, and `prod`. Protect production with GitHub Environment
 approvals and branch protection. Do not commit secrets or kubeconfig files.
 
-## Important practice notes
+## Important practice notes 
 - This is a learning baseline, not a payment processor. Checkout creates an order and records
   a `pending` payment status; integrate a PCI-compliant provider (e.g. Stripe/Razorpay) before
   accepting real payments. Never store card numbers/CVV.
