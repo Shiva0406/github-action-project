@@ -1,0 +1,4 @@
+environment: dev
+replicaCount: 1
+ingress: { enabled: false, className: nginx, host: bakery-dev.example.com, tlsSecret: bakery-tls }
+mysql: { storage: 2Gi, database: bakery, auth: { user: bakery_user, password: CHANGE_ME } }

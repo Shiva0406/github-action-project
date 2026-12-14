@@ -1,0 +1,28 @@
+# Safe defaults for a practice deployment. Override secrets outside version control.
+replicaCount: 2
+environment: dev
+imagePullSecrets: []
+api:
+  image: { repository: your-dockerhub-user/sweet-crumb-api, tag: latest, pullPolicy: IfNotPresent }
+  port: 3000
+  corsOrigin: "*"
+web:
+  image: { repository: your-dockerhub-user/sweet-crumb-web, tag: latest, pullPolicy: IfNotPresent }
+  port: 80
+mysql:
+  image: mysql:8.0
+  storage: 5Gi
+  database: bakery
+  auth:
+    user: bakery_user
+    password: CHANGE_ME
+service:
+  type: ClusterIP
+ingress:
+  enabled: false
+  className: nginx
+  host: bakery.example.com
+  tlsSecret: bakery-tls
+resources:
+  api: { requests: { cpu: 100m, memory: 128Mi }, limits: { cpu: 500m, memory: 512Mi } }
+  web: { requests: { cpu: 50m, memory: 64Mi }, limits: { cpu: 250m, memory: 256Mi } }

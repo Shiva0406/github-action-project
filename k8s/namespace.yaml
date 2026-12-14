@@ -1,0 +1,5 @@
+# Optional namespace for a raw-manifest practice deployment.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: bakery

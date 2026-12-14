@@ -1,0 +1,4 @@
+environment: staging
+replicaCount: 2
+ingress: { enabled: true, className: nginx, host: bakery-staging.example.com, tlsSecret: bakery-staging-tls }
+mysql: { storage: 5Gi, database: bakery, auth: { user: bakery_user, password: CHANGE_ME } }
