@@ -1,6 +1,6 @@
 # Sweet Crumb — 3-tier bakery store
 
-A practice-ready bakery application with a React frontend, Node/Express API, and MySQL database.
+A practice-ready bakery application with a React frontend, Node/Express API, and MySQL database. 
 It includes Docker Compose for local testing, GitHub Actions CI/CD, SonarQube configuration,
 Trivy image/filesystem scanning, Kubernetes manifests, and a Helm chart for dev/staging/prod.
 
