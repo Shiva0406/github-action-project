@@ -3,7 +3,7 @@
 A practice-ready bakery application with a React frontend, Node/Express API, and MySQL database. 
 It includes Docker Compose for local testing, GitHub Actions CI/CD, SonarQube configuration, 
 Trivy image/filesystem scanning, Kubernetes manifests, and a Helm chart for dev/staging/prod. 
-
+ 
 ## Architecture
 - **Web tier:** React + Vite, served by Nginx. Product catalogue, cart, checkout, order receipt. 
 - **API tier:** Node.js + Express REST API. Products, orders, health endpoint. 
